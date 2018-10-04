@@ -58,3 +58,24 @@ You're now set up and you can start running commands!
 ```
 $ bee version::write 0.1.0
 ```
+
+# Add custom commands
+
+`bee.sh` is not only a configuration file but a plain old bash-script file. You can add any custom code you like.
+Add your first custom command like this:
+
+```
+myproject::my_command() {
+  log_func
+  log_strong "My first command!"
+
+  # run any of the available commands
+  version::write 0.1.0
+}
+```
+
+Run `bee commands` and you will see that `myproject::my_command` is now available, too.
+
+```
+$ bee myproject::my_command
+```
