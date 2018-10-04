@@ -61,7 +61,7 @@ $ bee version::write 0.1.0
 
 # Add custom commands
 
-`bee.sh` is not only a configuration file but a plain old bash-script file. You can add any custom code you like.
+`bee.sh` is not only a configuration file but also a plain old bash script file. You can add any custom code you like.
 Add your first custom command like this:
 
 ```
