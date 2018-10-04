@@ -1,4 +1,4 @@
-Welcome to the bee wiki!
+# 🐝 bee - plugin-based automation - "it's just bash"
 
 - [[Install|Install]]
 - [[Setup|Setup]]
