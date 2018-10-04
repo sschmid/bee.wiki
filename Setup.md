@@ -80,4 +80,4 @@ Run `bee commands` and you will see that `myproject::my_command` is now availabl
 $ bee myproject::my_command
 ```
 
-[Explore the plugins](https://github.com/sschmid/bee/tree/master/plugins) to get inspired!
+[**Explore plugins**](https://github.com/sschmid/bee/tree/master/plugins) to get inspired!
