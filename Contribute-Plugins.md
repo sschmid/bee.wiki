@@ -1,0 +1,52 @@
+# Contribute Plugins
+
+You can read general information about contributing to bee in [CONTRIBUTING.md](https://github.com/sschmid/bee/blob/master/CONTRIBUTING.md)
+
+
+# Conventions
+
+Name your plugin sth simple, e.g. `sample`.
+
+1. Create a new folder within the plugins folder.
+2. Start every plugin with `#!/usr/bin/env bash` followed by your GitHub username and a short description highlighting the main functionality.
+3. Implement the `_new` function by prepending your plugin prefix, e.g. `sample::_new`.
+This function must echo the plugin prefix followed by all its dependencies and all required variables with
+reasonable default values.
+4. Add commands. Commands are functions that start with the plugin prefix, e.g. `sample::doSth`.
+Functions that don't start with the plugin prefixed will not be listed when running `bee commands` but can be used as helper functions.
+
+See existing plugins for reference: https://github.com/sschmid/bee/tree/master/plugins
+
+
+# Sample plugin
+
+```
+#!/usr/bin/env bash
+#
+# Author @yourGitHubUsername
+# Description
+
+sample::_new() {
+  echo '# sample => version
+SAMPLE_MESSAGE="It works!"'
+}
+
+sample::doSth() {
+  log_func
+  log_strong "${SAMPLE_MESSAGE}"
+  version::write "0.1.0"
+}
+```
+
+To test your new plugins easier you can edit `~/.beerc` and set the plugins folder
+to point to your local repository:
+
+```
+#!/usr/bin/env bash
+#BEE_PLUGINS="${BEE_HOME}/plugins"
+BEE_PLUGINS="path/to/your/bee/plugins"
+```
+
+---
+
+Thanks for your contribution and happy coding :)
