@@ -37,7 +37,7 @@ and modify the variables to fit your needs.
 PROJECT="MyProject"
 PLUGINS=(git utils version)
 
-# git
+# git => version
 
 # utils
 UTILS_RSYNC_INCLUDE=bee/utils/rsync_include.txt
