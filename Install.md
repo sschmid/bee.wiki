@@ -5,7 +5,7 @@ The easiest way to install bee is to run this command. This will install bee to 
 $ bash -c "$(curl -fsSL https://raw.githubusercontent.com/sschmid/bee/master/install)"
 ```
 
-You can also install multiple version of bee to different locations
+You can also install multiple versions of bee to different locations
 ```
 $ git clone https://github.com/sschmid/bee.git
 ```
