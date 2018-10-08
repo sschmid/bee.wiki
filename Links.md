@@ -1,0 +1,4 @@
+- [Install the Windows Subsystem for Linux - Microsoft Docs](https://docs.microsoft.com/windows/wsl/install-win10)
+- [Introduction to Advanced Bash Usage - James Pannacciulli @ OSCON 2014](https://www.youtube.com/watch?v=uqHjc7hlqd0)
+- [Bash scripting cheatsheet](https://devhints.io/bash)
+- [Shell Style Guide](https://google.github.io/styleguide/shell.xml)
