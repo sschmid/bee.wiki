@@ -7,15 +7,23 @@ You can read general information about contributing to bee in [CONTRIBUTING.md](
 
 Name your plugin something simple, e.g. `sample`.
 
-1. Create a new folder within the plugins folder.
+1. Create a new folder with your plugin name within the plugins folder.
 2. Start every plugin with `#!/usr/bin/env bash` followed by your GitHub username and a short description highlighting the main functionality.
 3. Implement the `_new` function by prepending your plugin prefix, e.g. `sample::_new`.
 This function must echo the plugin prefix followed by all its dependencies and all required variables with
 reasonable default values.
 4. Add commands. Commands are functions that start with the plugin prefix, e.g. `sample::doSth`.
 Functions that don't start with the plugin prefixed will not be listed when running `bee commands` but can be used as helper functions.
+5. If your plugin requires additional files, please create a `templates` folder and provide sample files
+6. Add a README.md with these sections:
+    - List of commands with explanations
+    - List of bee dependencies and 3rd party dependencies
+    - Examples
 
-See existing plugins for reference: https://github.com/sschmid/bee/tree/master/plugins
+See existing readme for reference:
+- https://github.com/sschmid/bee/tree/master/plugins/utils
+- https://github.com/sschmid/bee/tree/master/plugins/ios
+- https://github.com/sschmid/bee/tree/master/plugins/doxygen
 
 
 # Sample plugin
@@ -38,7 +46,7 @@ sample::doSth() {
 }
 ```
 
-To test your new plugins easier you can edit `~/.beerc` and set the plugins folder
+To test your new plugins you can edit `~/.beerc` and set the plugins folder
 to point to your local repository:
 
 ```
