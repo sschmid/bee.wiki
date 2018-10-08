@@ -4,4 +4,5 @@
 - [[Setup|Setup]]
 - [Explore plugins](https://github.com/sschmid/bee/tree/master/plugins)
 - [[Contribute Plugins|Contribute Plugins]]
+- [[bee bash completion|bee bash completion]]
 - [[Links|Links]]
