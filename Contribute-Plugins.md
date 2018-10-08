@@ -5,7 +5,7 @@ You can read general information about contributing to bee in [CONTRIBUTING.md](
 
 # Conventions
 
-Name your plugin sth simple, e.g. `sample`.
+Name your plugin something simple, e.g. `sample`.
 
 1. Create a new folder within the plugins folder.
 2. Start every plugin with `#!/usr/bin/env bash` followed by your GitHub username and a short description highlighting the main functionality.
