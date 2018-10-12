@@ -80,4 +80,18 @@ Run `bee commands` and you will see that `myproject::my_command` is now availabl
 $ bee myproject::my_command
 ```
 
+Running `bee myproject::my_command` results in this:
+
+```
+################################################################################
+# 🐝 myproject::my_command
+################################################################################
+
+################################################################################
+# 🐝 My first command!
+################################################################################
+0.1.0
+🐝 bzzzz (0 seconds)
+```
+
 [**Explore plugins**](https://github.com/sschmid/bee/tree/master/plugins) to get inspired!
