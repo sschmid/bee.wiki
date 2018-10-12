@@ -70,7 +70,9 @@ myproject::my_command() {
   log_strong "My first command!"
 
   # run any of the available commands
+  log "Writing version..."
   version::write 0.1.0
+  echo "The version is: $(version::read)"
 }
 ```
 
@@ -90,7 +92,9 @@ Running `bee myproject::my_command` results in this:
 ################################################################################
 # 🐝 My first command!
 ################################################################################
+🐝 Writing version...
 0.1.0
+The version is: 0.1.0
 🐝 bzzzz (0 seconds)
 ```
 
