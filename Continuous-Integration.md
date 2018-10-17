@@ -1,6 +1,6 @@
 # Continuous Integration
 
-bee is a perfect match with continuous integration tools such as [Jenkins](https://jenkins.io), [Travis CI](https://travis-ci.org) or [TeamCity](https://www.jetbrains.com/teamcity/). Create and evolve your bee build scripts locally and use the very same build pipeline on your build server.
+bee is a perfect match for continuous integration tools such as [Jenkins](https://jenkins.io), [Travis CI](https://travis-ci.org) or [TeamCity](https://www.jetbrains.com/teamcity/). Create and evolve your bee build scripts locally and use the very same build pipeline on your build server.
 
 ```sh
 $ bee myproject::distribute
