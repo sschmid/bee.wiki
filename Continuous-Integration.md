@@ -8,7 +8,7 @@ $ bee myproject::distribute
 
 # Security
 
-To avoid having private keys or access tokens in your VCS consider saving sensible data on the build server and source in your `bee.sh`.
+To avoid having private keys or access tokens in your VCS consider saving sensible data on the build server and source in your `bee.sh`. `bee.sh` will be checked into your VCS while `my_project.sh` is not shared.
 
 bee.sh
 ```sh
@@ -38,3 +38,10 @@ UNITY="/Applications/Unity/Hub/Editor/2018.2.11f1/Unity.app/Contents/MacOS/Unity
 
 This is the `.travis.yml` from [Entitas](https://github.com/sschmid/Entitas-CSharp) which is using bee to automatically run unit tests:
 - [Entitas - .travis.yml](https://github.com/sschmid/Entitas-CSharp/blob/develop/.travis.yml)
+
+If your builds always start with a clean machine or instance, simply install bee before running any commands:
+
+```
+$ sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/sschmid/bee/master/install)"
+$ bee dotnet::tests
+```
