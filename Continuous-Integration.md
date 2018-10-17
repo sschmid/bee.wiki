@@ -36,7 +36,7 @@ UNITY="/Applications/Unity/Hub/Editor/2018.2.11f1/Unity.app/Contents/MacOS/Unity
 
 # Example
 
-This is the `.travis.yml` from [Entitas](https://github.com/sschmid/Entitas-CSharp) which is using bee to automatically run unit tests:
+This is the `.travis.yml` from [Entitas](https://github.com/sschmid/Entitas-CSharp) which is using bee to automatically run unit tests using [Travis CI](https://travis-ci.org)
 - [Entitas - .travis.yml](https://github.com/sschmid/Entitas-CSharp/blob/develop/.travis.yml)
 
 If your builds always start with a clean machine or instance, simply install bee before running any commands:
