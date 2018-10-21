@@ -14,6 +14,7 @@ Open `bee.sh` in a text editor and specify the project name and plugins you'd li
 ```
 PROJECT="MyProject"
 PLUGINS=(git utils version)
+RESOURCES=.bee
 ```
 
 For a complete list of all available plugins run:
@@ -36,6 +37,7 @@ and modify the variables to fit your needs.
 #!/usr/bin/env bash
 PROJECT="MyProject"
 PLUGINS=(git utils version)
+RESOURCES=.bee
 
 # git => version
 
@@ -52,6 +54,14 @@ Plugins extend bee and provide additional commands. To see the full list of avai
 ```
 $ bee commands
 ```
+
+Some plugins require additional resources. Run the `res` command to copy template files to `RESOURCES`.
+
+```
+$ bee res git utils version
+```
+
+See the `RESOURCES` folder and make changes to the files if needed.
 
 You're now set up and you can start running commands!
 
