@@ -47,12 +47,13 @@ sample::doSth() {
 ```
 
 To test your new plugins you can edit `~/.beerc` and set the plugins folder
-to point to your local repository:
+to point to your local repository or to your user plugins:
 
 ```
 #!/usr/bin/env bash
 #BEE_PLUGINS="${BEE_HOME}/plugins"
 BEE_PLUGINS="path/to/your/bee/plugins"
+BEE_USER_PLUGINS="path/to/your/bee/plugins"
 ```
 
 ---
