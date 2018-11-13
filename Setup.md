@@ -108,4 +108,15 @@ The version is: 0.1.0
 🐝 bzzzz (0 seconds)
 ```
 
+# Add your own plugins
+
+To add your own plugins you can edit `~/.beerc` and set the user plugins folder
+to point to your local user plugins:
+
+```
+#!/usr/bin/env bash
+BEE_PLUGINS="${BEE_HOME}/plugins"
+BEE_USER_PLUGINS="path/to/your/bee/plugins"
+```
+
 [**Explore plugins**](https://github.com/sschmid/bee/tree/master/plugins) to get inspired!
