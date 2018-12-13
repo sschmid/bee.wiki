@@ -43,5 +43,5 @@ If your builds always start with a clean machine or instance, simply install bee
 
 ```
 $ sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/sschmid/bee/master/install)"
-$ bee dotnet::tests
+$ bee nspec::run
 ```
