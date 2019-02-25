@@ -1,3 +1,6 @@
+# Requirements
+The bee repository uses [git lfs](https://git-lfs.github.com). Please make sure that you have git lfs installed.
+
 # Install
 
 The easiest way to install bee is to run this command. This will install bee to `/usr/local/bin/bee`
