@@ -51,8 +51,8 @@ sample::doSth() {
 }
 ```
 
-To test your new plugins you can edit `~/.beerc` and set the plugins folder
-to point to your local repository or to your user plugins:
+To test your new plugins you can edit `~/.beerc` and add the plugins folder
+to your local repository or to your user plugins:
 
 ```
 #!/usr/bin/env bash
