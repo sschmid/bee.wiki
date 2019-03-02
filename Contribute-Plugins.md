@@ -12,10 +12,11 @@ Name your plugin something simple, e.g. `sample`.
 3. Implement the `_new` function by prepending your plugin name, e.g. `sample::_new`.
 This function must echo the plugin name followed by all its dependencies and all required variables with
 reasonable default values. Variables should be all uppercase and start with the plugin name, e.g. `SAMPLE_MESSAGE `
-4. Add commands. Commands are functions that start with the plugin name, e.g. `sample::doSth`.
+4. If your plugin has any dependencies to other plugins you have to implement the `_deps` function by prepending your plugin name, e.g. `sample::_deps`. This function must echo all dependencies.
+5. Add commands. Commands are functions that start with the plugin name, e.g. `sample::doSth`.
 Functions that don't start with the plugin prefix will not be listed when running `bee commands` but can be used as helper functions.
-5. If your plugin requires additional files, please create a `templates` folder and provide sample files
-6. Add a README.md with these sections:
+6. If your plugin requires additional files, please create a `templates` folder and provide sample files
+7. Add a README.md with these sections:
     - List of commands with explanations
     - List of bee dependencies and 3rd party dependencies
     - Examples
@@ -35,8 +36,12 @@ See existing readme for reference:
 # Description
 
 sample::_new() {
-  echo '# sample => version
-SAMPLE_MESSAGE="It works!"'
+  echo "# sample => $(sample::_deps)"
+  echo 'SAMPLE_MESSAGE="It works!"'
+}
+
+sample::_deps() {
+  echo "version"
 }
 
 sample::doSth() {
@@ -51,9 +56,7 @@ to point to your local repository or to your user plugins:
 
 ```
 #!/usr/bin/env bash
-#BEE_PLUGINS="${BEE_HOME}/plugins"
-BEE_PLUGINS="path/to/your/bee/plugins"
-BEE_USER_PLUGINS="path/to/your/bee/plugins"
+BEE_PLUGINS=("${BEE_HOME}/plugins" "path/to/your/bee/plugins")
 ```
 
 ---
