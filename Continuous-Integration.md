@@ -31,7 +31,10 @@ ALTOOL="/Applications/Xcode.app/Contents/Applications/Application Loader.app/Con
 SLACK_WEBHOOK_URL="https://hooks.slack.com/services/abc123
 
 # unity
-UNITY="/Applications/Unity/Hub/Editor/2018.2.11f1/Unity.app/Contents/MacOS/Unity"
+UNITY="/Applications/Unity/Hub/Editor/2019.2.5f1/Unity.app/Contents/MacOS/Unity"
+UNITY_SERIAL="AB-CDEF-GHIJ-KLMN-OPQRS-TUVW"
+UNITY_USER="user@company.com"
+UNITY_PASSWORD="password"
 ```
 
 # Example
@@ -43,5 +46,5 @@ If your builds always start with a clean machine or instance, simply install bee
 
 ```
 $ sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/sschmid/bee/master/install)"
-$ bee nspec::run
+$ bee myproject::distribute
 ```
