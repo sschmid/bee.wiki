@@ -25,7 +25,6 @@ ANDROID_ADB="${HOME}/Library/Android/sdk/platform-tools/adb"
 # ios
 IOS_USER="my@mail.com"
 IOS_PASSWORD="abc123"
-ALTOOL="/Applications/Xcode.app/Contents/Applications/Application Loader.app/Contents/Frameworks/ITunesSoftwareService.framework/Support/altool"
 
 # slack
 SLACK_WEBHOOK_URL="https://hooks.slack.com/services/abc123
