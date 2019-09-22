@@ -1,4 +1,4 @@
-# 🐝 bee - plugin-based automation - "it's just bash"
+# 🐝 bee - plugin-based bash automation
 
 - [[Install|Install]]
 - [[Setup|Setup]]
