@@ -26,7 +26,6 @@ $ bee update
 
 You can install a specific bee version and specify a custom .beerc which can be very useful in a temporary CI job on a machine without bee installed
 ```
-$ export GIT_LFS_SKIP_SMUDGE=1
-$ git clone --depth 1 --branch <tag> git@github.com:sschmid/bee.git
+$ bash -c "tag=<tag>;$(curl -fsSL https://raw.githubusercontent.com/sschmid/bee/master/get)"
 $ export BEE_RC=.beerc
 ```
