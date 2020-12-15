@@ -21,11 +21,3 @@ This will update bee to the latest version
 ```
 $ bee update
 ```
-
-# Install a specific bee version
-
-You can install a specific bee version and specify a custom .beerc which can be very useful in a temporary CI job on a machine without bee installed
-```
-$ bash -c "tag=<tag>;$(curl -fsSL https://raw.githubusercontent.com/sschmid/bee/master/get)"
-$ export BEE_RC=.beerc
-```
