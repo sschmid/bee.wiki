@@ -8,9 +8,9 @@ $ bee myproject::distribute
 
 # Security
 
-To avoid having private keys or access tokens in your VCS consider saving sensible data on the build server and source in your `bee.sh`. `bee.sh` will be checked into your VCS while `my_project.sh` is not shared but stored locally.
+To avoid having private keys or access tokens in your VCS consider saving sensible data on the build server and source in your `.beerc`. `.beerc` will be checked into your VCS while `my_project.sh` is not shared but stored locally.
 
-bee.sh
+.beerc
 ```sh
 source "${HOME}/.bee/my_project.sh"
 ```

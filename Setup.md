@@ -1,20 +1,22 @@
 # Setup
 
-For some plugins to work, you need to create a file called `bee.sh`.
+For some plugins to work, you need to create a file called `.beerc` in your project folder.
 It's a like a configuration file that will contain all required variables and your custom code.
-Navigate to your project and create a new `bee.sh` file.
+Navigate to your project and create a new `.beerc` file.
 
 ```
 $ cd MyProject
 $ bee new
 ```
 
-Open `bee.sh` in a text editor and specify the project name and plugins you'd like to use.
+Open `.beerc` in a text editor and specify the project name and plugins you'd like to use.
 
 ```
-PROJECT="MyProject"
+BEE_PROJECT="MyProject"
+BEE_VERSION=0.37.0
+BEE_PLUGINS=("${BEE_HOME}/plugins")
+BEE_RESOURCES=.bee
 PLUGINS=(git utils version)
-RESOURCES=.bee
 ```
 
 For a complete list of all available plugins run:
@@ -30,14 +32,16 @@ Run the `new` command with a list of all desired plugins as arguments to print a
 $ bee new git utils version
 ```
 
-This will print the required code and copies it to the clipboard. Paste it into your `bee.sh`
+This will print the required code and copies it to the clipboard. Paste it into your `.beerc`
 and modify the variables to fit your needs.
 
 ```
 #!/usr/bin/env bash
-PROJECT="MyProject"
+BEE_PROJECT="MyProject"
+BEE_VERSION=0.37.0
+BEE_PLUGINS=("${BEE_HOME}/plugins")
+BEE_RESOURCES=.bee
 PLUGINS=(git utils version)
-RESOURCES=.bee
 
 # git => version
 
@@ -71,7 +75,7 @@ $ bee version::write 0.1.0
 
 # Add custom commands
 
-`bee.sh` is not only a configuration file but also a plain old bash script file. You can add any custom code you like.
+`.beerc` is not only a configuration file but also a plain old bash script file. You can add any custom code you like.
 Add your first custom command like this:
 
 ```
@@ -110,12 +114,12 @@ The version is: 0.1.0
 
 # Add your own plugins
 
-To add your own plugins you can edit `~/.beerc` and add a plugins folder
-to point to your local user plugins:
+To add your own plugins you can edit your project `.beerc` or your global system `~/.beerc` and add a plugins folder
+that points to your local user plugins:
 
 ```
 #!/usr/bin/env bash
-BEE_PLUGINS=("${BEE_HOME}/plugins" "path/to/your/bee/plugins")
+export BEE_PLUGINS=("${BEE_HOME}/plugins" "path/to/your/bee/plugins")
 ```
 
 [**Explore plugins**](https://github.com/sschmid/bee/tree/master/plugins) to get inspired!
