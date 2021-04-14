@@ -19,9 +19,6 @@ my_project.sh
 ```
 #!/usr/bin/env bash
 
-# android
-ANDROID_ADB="${HOME}/Library/Android/sdk/platform-tools/adb"
-
 # ios
 IOS_USER="my@mail.com"
 IOS_PASSWORD="abc123"
@@ -30,7 +27,7 @@ IOS_PASSWORD="abc123"
 SLACK_WEBHOOK_URL="https://hooks.slack.com/services/abc123
 
 # unity
-UNITY="/Applications/Unity/Hub/Editor/2019.2.5f1/Unity.app/Contents/MacOS/Unity"
+UNITY="/Applications/Unity/Hub/Editor/${UNITY_VERSION:-2019.4.15f1}/Unity.app/Contents/MacOS/Unity"
 UNITY_SERIAL="AB-CDEF-GHIJ-KLMN-OPQRS-TUVW"
 UNITY_USER="user@company.com"
 UNITY_PASSWORD="password"
