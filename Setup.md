@@ -116,4 +116,4 @@ BEE_PLUGIN_REGISTRIES=(
 )
 ```
 
-[**Explore plugins**](https://github.com/sschmid/bee/tree/master/plugins) to get inspired!
+[**Explore plugins**](https://github.com/sschmid/beehub) to get inspired!
