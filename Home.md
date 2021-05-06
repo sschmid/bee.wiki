@@ -2,7 +2,7 @@
 
 - [[Install|Install]]
 - [[Setup|Setup]]
-- [Explore plugins](https://github.com/sschmid/bee/tree/master/plugins)
+- [Explore plugins](https://github.com/sschmid/beehub)
 - [[Contribute Plugins|Contribute Plugins]]
 - [[bee bash completion|bee bash completion]]
 - [[Continuous Integration|Continuous Integration]]
