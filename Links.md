@@ -4,6 +4,7 @@
 - [Introduction to Advanced Bash Usage - James Pannacciulli @ OSCON 2014](https://www.youtube.com/watch?v=uqHjc7hlqd0)
 - [Bash scripting cheatsheet](https://devhints.io/bash)
 - [Creating a bash completion script](https://iridakos.com/tutorials/2018/03/01/bash-programmable-completion-tutorial.html)
+- [Programmable Completion Builtins](https://www.gnu.org/software/bash/manual/html_node/Programmable-Completion-Builtins.html#Programmable-Completion-Builtins)
 - [Bash Pitfalls](http://mywiki.wooledge.org/BashPitfalls)
 
 # Tools
