@@ -13,6 +13,7 @@
 - [ShellCheck - A shell script static analysis tool](https://github.com/koalaman/shellcheck)
 - [shfmt](https://github.com/mvdan/sh)
 - [Docker](https://www.docker.com)
+- [Advanced Dockerfiles](https://www.docker.com/blog/advanced-dockerfiles-faster-builds-and-smaller-images-using-buildkit-and-multistage-builds)
 
 # Windows Subsystem for Linux
 - [Install the Windows Subsystem for Linux - Microsoft Docs](https://docs.microsoft.com/windows/wsl/install-win10)
