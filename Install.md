@@ -1,6 +1,4 @@
 # Requirements
-bee versions before 0.36.0 use [git lfs](https://git-lfs.github.com). Please make sure that you have git lfs installed.
-
 bee ist tested on modern Bash and won't run on old versions like Bash 3.2
 
 # Install
