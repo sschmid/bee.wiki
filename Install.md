@@ -1,5 +1,5 @@
 # Requirements
-bee ist tested on modern Bash and won't run on old versions like Bash 3.2
+bee requires bash 5.1 and above
 
 # Install
 
