@@ -1,119 +1,89 @@
 # Setup
 
-For some plugins to work, you need to create a file called `.beerc` in your project folder.
-It's a like a configuration file that will contain all required variables and your custom code.
-Navigate to your project and create a new `.beerc` file.
+You can run bee from any folder.
+However, it's recommended to run `bee new` while being in a project folder to
+create a `Beefile`. The `Beefile` contains necessary configuration like
+project name, bee version and which plugins should be enabled.
+Some plugins may require additional configuration,
+please update your Beefile accordingly.
 
 ```
-$ cd MyProject
-$ bee new
+cd MyProject
+bee new
 ```
 
-Open `.beerc` in a text editor and specify the project name and plugins you'd like to use.
+Open `Beefile` in a text editor and specify the project name and plugins you'd like to use.
 
 ```
-BEE_PROJECT="MyProject"
-BEE_VERSION=0.39.0
-PLUGINS=(git version)
+BEE_PROJECT=MyProject
+
+# BEE_VERSION is optional.
+# If not assigned, it will use the bee version installed on your system.
+# Use BEE_VERSION to keep using an older version for backwards compatibility.
+BEE_VERSION=1.0.0
+
+# Specify which plugins you'd like to use
+BEE_PLUGINS=(
+  github
+  semver
+)
 ```
 
 For a complete list of all available plugins run:
 
 ```
-$ bee pull
-$ bee plugins -a
+bee pull
+bee hubs
+```
+
+Run `bee install` to install all specified plugins into `~/.bee/caches/plugins`
+
+```
+bee install
 ```
 
 Some plugins require specific variables to be set in order to work properly.
-Run the `new` command with a list of all desired plugins as arguments to print a sample code template for all required variables.
+Run `bee <plugin>` without arguments to print the plugin help.
 
 ```
-$ bee new git version
+bee semver
 ```
 
-This will print the required code and copies it to the clipboard. Paste it into your `.beerc`
-and modify the variables to fit your needs.
+This will print the plugin help. See the `template` section for required
+variables and copy them into your `Beefile`.
+Variables marked with `# default` are optional and will have a default value.
 
 ```
-#!/usr/bin/env bash
-BEE_PROJECT="MyProject"
-BEE_VERSION=0.39.0
-PLUGINS=(git version)
+BEE_PROJECT=MyProject
+BEE_VERSION=1.0.0
+BEE_PLUGINS=(
+  github
+  semver
+)
 
-# version
-VERSION_PATH=version.txt
+GITHUB_ORG="org"
+GITHUB_ORG_ID="0123456789"
+GITHUB_REPO="${GITHUB_ORG}/${BEE_PROJECT}"
+
+# GITHUB_TOKEN is a secret and should not be commited in plain text.
+# Implement a safe way how to retrieve the value,
+# e.g. read from keychain
+# Can also be set as an env variable,
+# e.g. when using GitHub actions and GitHub secrets
+GITHUB_TOKEN="$(secrets GITHUB_TOKEN)"
 ```
 
-Plugins extend bee and provide additional commands. To see the full list of available commands run:
+Some plugins require additional resources. Run `bee res <plugin>` to copy
+resource files to `BEE_RESOURCES` (default: `.bee`).
 
 ```
-$ bee commands
-```
-
-Some plugins require additional resources. Run the `res` command to copy resource files to `BEE_RESOURCES`.
-
-```
-$ bee res git version
+bee res ios
 ```
 
 See the `BEE_RESOURCES` folder and make changes to the files if needed.
 
-You're now set up and you can start running commands!
+You're all set now and you can start running commands!
 
 ```
-$ bee version::write 0.1.0
+bee semver write 0.1.0
 ```
-
-# Add custom commands
-
-`.beerc` is not only a configuration file but also a plain old bash script file. You can add any custom code you like.
-Add your first custom command like this:
-
-```
-myproject::my_command() {
-  log_func
-  log_info "My first command!"
-
-  # run any of the available commands
-  log "Writing version..."
-  version::write 0.1.0
-  echo "The version is: $(version::read)"
-}
-```
-
-Run `bee commands` and you will see that `myproject::my_command` is now available, too.
-
-```
-$ bee myproject::my_command
-```
-
-Running `bee myproject::my_command` results in this:
-
-```
-################################################################################
-# 🐝 myproject::my_command
-################################################################################
-
-################################################################################
-# 🐝 My first command!
-################################################################################
-🐝 Writing version...
-0.1.0
-The version is: 0.1.0
-🐝 bzzzz (0 seconds)
-```
-
-# Add your own plugins
-
-To add your own plugins you can edit your project `.beerc` or your global system `~/.beerc` and add a plugin registers:
-
-```
-#!/usr/bin/env bash
-BEE_PLUGIN_REGISTRIES=(
-  git@github.com:sschmid/beehub.git
-  # add your plugin registers
-  git@github.com:<username>/beehub.git
-)
-```
-
-[**Explore plugins**](https://github.com/sschmid/beehub) to get inspired!
