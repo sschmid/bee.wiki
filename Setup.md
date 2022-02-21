@@ -19,7 +19,7 @@ BEE_PROJECT=MyProject
 
 # BEE_VERSION is optional.
 # If not assigned, it will use the bee version installed on your system.
-# Use BEE_VERSION to keep using an older version for backwards compatibility.
+# Use BEE_VERSION to keep using a specific version for backwards compatibility.
 BEE_VERSION=1.0.0
 
 # Specify which plugins you'd like to use
