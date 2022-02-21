@@ -1,37 +1,14 @@
 # Continuous Integration
 
-bee is a perfect match for continuous integration tools such as [Jenkins](https://jenkins.io), [Travis CI](https://travis-ci.org) or [TeamCity](https://www.jetbrains.com/teamcity/). Create and evolve your bee build scripts locally and use the very same build pipeline on your build server.
+bee is a perfect match for continuous integration tools such as [GitHub Actions](https://github.com/features/actions), [Jenkins](https://jenkins.io), [Travis CI](https://travis-ci.org) or [TeamCity](https://www.jetbrains.com/teamcity/). Create and evolve your bee build scripts locally and use the very same build pipeline on your build server.
 
 ```sh
-$ bee myproject::distribute
+bee myproject distribute
 ```
 
 # Security
 
-To avoid having private keys or access tokens in your VCS consider saving sensible data on the build server and source in your `.beerc`. `.beerc` will be checked into your VCS while `my_project.sh` is not shared but stored locally.
-
-.beerc
-```sh
-source "${HOME}/.bee/my_project.sh"
-```
-
-my_project.sh
-```
-#!/usr/bin/env bash
-
-# ios
-IOS_USER="my@mail.com"
-IOS_PASSWORD="abc123"
-
-# slack
-SLACK_WEBHOOK_URL="https://hooks.slack.com/services/abc123
-
-# unity
-UNITY="/Applications/Unity/Hub/Editor/${UNITY_VERSION:-2019.4.15f1}/Unity.app/Contents/MacOS/Unity"
-UNITY_SERIAL="AB-CDEF-GHIJ-KLMN-OPQRS-TUVW"
-UNITY_USER="user@company.com"
-UNITY_PASSWORD="password"
-```
+To avoid having private keys or access tokens in your VCS consider using [GitHub Encrypted secrets](https://docs.github.com/en/actions/security-guides/encrypted-secrets), [Jenkins secrets](https://www.jenkins.io/doc/developer/security/secrets/) or similar.
 
 # Example
 
@@ -41,6 +18,6 @@ This is the `.travis.yml` from [Entitas](https://github.com/sschmid/Entitas-CSha
 If your builds always start with a clean machine or instance, simply install bee before running any commands:
 
 ```
-$ sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/sschmid/bee/master/install)"
-$ bee myproject::distribute
+sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/sschmid/bee/master/install)"
+bee myproject distribute
 ```
