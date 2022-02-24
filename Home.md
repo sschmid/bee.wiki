@@ -1,6 +1,5 @@
 # 🐝 bee - plugin-based bash automation
 
-- [[FAQ|FAQ]]
 - [[Install|Install]]
 - [[Setup|Setup]]
 - [Explore plugins](https://github.com/sschmid/beehub)
@@ -8,3 +7,4 @@
 - [[bee bash completion|bee bash completion]]
 - [[Continuous Integration|Continuous Integration]]
 - [[Links|Links]]
+- [[FAQ|FAQ]]
