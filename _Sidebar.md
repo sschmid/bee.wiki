@@ -1,3 +1,4 @@
+- [[FAQ|FAQ]]
 - [[Install|Install]]
 - [[Setup|Setup]]
 - [Explore plugins](https://github.com/sschmid/beehub)
