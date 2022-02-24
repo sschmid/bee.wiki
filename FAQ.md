@@ -139,3 +139,7 @@ BEE_PLUGINS=(github)
 ```
 
 Running `bee install` without any arguments will install all plugins and their dependencies listed `BEE_PLUGINS`
+
+--------------------------------------------------------------------------------
+
+# [⬅ Back to wiki](https://github.com/sschmid/bee/wiki)
