@@ -138,4 +138,4 @@ Typically you specify all plugins in your `Beefile`. You can optionally specify 
 BEE_PLUGINS=(github)
 ```
 
-Running `bee install` without any arguments will install all plugins and their dependencies listed `BEE_PLUGINS`.
+Running `bee install` without any arguments will install all plugins and their dependencies listed `BEE_PLUGINS`
