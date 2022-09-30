@@ -73,6 +73,15 @@ GITHUB_REPO="${GITHUB_ORG}/${BEE_PROJECT}"
 GITHUB_TOKEN="$(secrets GITHUB_TOKEN)"
 ```
 
+You can implement a special function called `bee::secrets` to delay setting
+secrets until a plugin is loaded and about to run.
+
+```
+bee::secrets() {
+  GITHUB_TOKEN="$(secrets GITHUB_TOKEN)"
+}
+```
+
 Some plugins require additional resources. Run `bee res <plugin>` to copy
 resource files to `BEE_RESOURCES` (default: `.bee`).
 
